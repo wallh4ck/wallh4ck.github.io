@@ -3,38 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050708">
-<meta name="description" content="Pulse package details — ASTRO RnD.">
+<meta name="theme-color" content="#0d1117">
+<meta name="description" content="Pulse — system metrics HUD for rootless iOS, by ASTRO RnD.">
 <link rel="icon" href="data:,">
 <title>Pulse — ASTRO RnD</title>
 <style>
-:root{color-scheme:dark;--bg:#090d10;--ink:#edf8f6;--muted:#9aabad;--line:#26363a;--accent:#6fffe0}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}main{width:min(680px,100%);margin:auto;padding:48px 22px 64px}a{color:inherit;text-decoration:none}:focus-visible{outline:2px dashed var(--accent);outline-offset:4px}.brand{font-size:12px;letter-spacing:.12em;color:var(--accent)}h1{margin:36px 0 10px;font-size:clamp(48px,14vw,80px);line-height:1;letter-spacing:-.06em}.version{color:var(--accent)}.lead{color:var(--muted);margin:24px 0 36px}.meta{border-top:1px solid var(--line)}.row{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid var(--line)}.row span:first-child{color:var(--muted)}.row span:last-child{text-align:right;overflow-wrap:anywhere}.features{margin:34px 0;padding-left:20px;color:var(--muted)}.features li{margin:8px 0}.actions{display:grid;gap:12px;margin-top:36px}.button{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 18px;border:1px solid var(--accent);color:var(--accent)}.button.primary{background:var(--accent);color:var(--bg);font-weight:700}footer{margin-top:42px;color:var(--muted);font-size:12px}
+:root{color-scheme:dark;--bg:#0d1117;--panel:#161b22;--navy:#0a2540;--ink:#f0f6fc;--text:#c9d1d9;--muted:#8b949e;--line:#30363d;--blue:#79c0ff}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}:focus-visible{outline:2px solid var(--blue);outline-offset:4px}img{display:block;max-width:100%}.banner{display:flex;min-height:230px;align-items:center;justify-content:center;flex-direction:column;padding:38px 20px;text-align:center;background:linear-gradient(115deg,var(--bg),var(--navy));border-bottom:1px solid var(--line)}h1{margin:0;color:#fff;font-size:clamp(58px,12vw,86px);font-weight:700;letter-spacing:-.055em;line-height:1}.banner p{margin:20px 0 0;color:var(--blue);font-size:13px;letter-spacing:.08em}.intro{padding:26px 20px 22px;text-align:center}.tagline{margin:0;color:var(--ink);font-size:17px}.tagline small{display:block;margin-top:5px;color:var(--muted);font-size:13px}.badges{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:20px}.badge{display:inline-flex;overflow:hidden;border-radius:4px;font:600 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.035em}.badge span{padding:8px 9px;background:var(--panel);color:var(--text)}.badge strong{padding:8px 9px;background:var(--navy);color:var(--blue);font-weight:600}.nav{margin-top:22px;display:flex;justify-content:center;flex-wrap:wrap;gap:10px;color:var(--muted)}main{width:min(900px,100%);margin:0 auto;padding:14px 22px 40px}section{margin-top:30px}h2{margin:0 0 20px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--ink);font-size:25px;line-height:1.25}h3{margin:0 0 8px;color:var(--ink);font-size:17px}p{margin:0 0 16px}.lead strong{color:var(--ink)}.screenshot{overflow:hidden;border:1px solid var(--line);border-radius:8px;background:var(--panel)}.screenshot img{width:100%}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}.features p{margin:0;color:var(--muted);font-size:14px}.metrics{width:100%;border-collapse:collapse}.metrics th,.metrics td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}.metrics th{color:var(--ink);background:var(--panel)}.metrics td:first-child{color:var(--ink);white-space:nowrap}code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}code{padding:2px 5px;border-radius:4px;background:var(--panel);color:var(--blue);font-size:.9em}.modes{display:grid;grid-template-columns:1fr 1fr;gap:28px}.modes p{color:var(--muted)}pre{margin:16px 0 0;padding:18px;overflow:auto;border:1px solid var(--line);border-radius:7px;background:#010409;color:var(--blue);font-size:12px;line-height:1.7}.package-meta{margin-top:28px;border-top:1px solid var(--line)}.row{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line)}.row span:first-child{color:var(--muted)}.row span:last-child{text-align:right;overflow-wrap:anywhere}.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}.button{display:flex;min-height:48px;align-items:center;justify-content:center;padding:11px 16px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font-weight:600;text-align:center}.button:hover{border-color:var(--blue);text-decoration:none}.button.primary{border-color:var(--navy);background:var(--navy);color:var(--blue)}footer{padding:30px 20px 34px;border-top:1px solid var(--line);text-align:center}footer strong{color:var(--ink)}footer p{margin:5px 0 14px;color:var(--muted);font-size:13px}.footer-line{height:70px;background:linear-gradient(115deg,var(--navy),var(--bg))}@media(max-width:620px){.banner{min-height:200px}.banner p{font-size:11px}.intro{padding-inline:16px}main{padding-inline:16px}.features,.modes{grid-template-columns:1fr;gap:20px}.features>div{padding-bottom:18px;border-bottom:1px solid var(--line)}.features>div:last-child{padding-bottom:0;border:0}.metrics th,.metrics td{padding:9px 8px;font-size:13px}.actions{grid-template-columns:1fr}.row{font-size:13px}h2{font-size:23px}}
 </style>
 </head>
 <body>
+<header class="banner">
+<h1>Pulse</h1>
+<p>SYSTEM METRICS HUD FOR ROOTLESS iOS</p>
+</header>
+<div class="intro">
+<p class="tagline"><strong>Your iPhone's vital signs. One elegant overlay.</strong><small>Minimalist real-time telemetry, hosted directly inside SpringBoard.</small></p>
+<div class="badges" aria-label="Package badges">
+<div class="badge"><span>RELEASE</span><strong>v1.1.1</strong></div>
+<div class="badge"><span>PLATFORM</span><strong>ROOTLESS iOS</strong></div>
+<div class="badge"><span>ARCH</span><strong>arm64</strong></div>
+</div>
+<nav class="nav" aria-label="Package links"><a href="#installation">Installation</a><span>·</span><a href="https://github.com/wallh4ck/Pulse/releases/latest">Download</a><span>·</span><a href="https://github.com/wallh4ck/Pulse/issues">Issues</a></nav>
+</div>
 <main>
-<a class="brand" href="../../">ASTRO RnD / REPOSITORY</a>
-<h1>Pulse <span class="version">1.1.1</span></h1>
-<p class="lead">Your iPhone's vital signs. One elegant overlay. Real-time telemetry hosted directly inside SpringBoard.</p>
-<div class="meta">
-<div class="row"><span>Package</span><span>com.astro.pulse</span></div>
+<section aria-labelledby="meet">
+<h2 id="meet">Meet Pulse</h2>
+<p class="lead"><strong>Pulse</strong> is a lightweight system-metrics HUD for rootless jailbroken iPhones. A high-level transparent window renders above the Home Screen, Lock Screen, Notification Center, apps and games — while the telemetry engine remains hosted in <strong>SpringBoard</strong>.</p>
+<div class="screenshot"><img src="https://files.catbox.moe/ak94wz.png" alt="Pulse native settings, Dark Material HUD and CLI Mode" width="1200" height="1120"></div>
+<div class="features">
+<div><h3>Live</h3><p>Nine real-time metrics with optional 30-second graphs and independent visibility controls.</p></div>
+<div><h3>Lightweight</h3><p>No live blur, Auto Layout or <code>drawRect:</code> rendering. Built to stay out of the frame budget.</p></div>
+<div><h3>Native</h3><p>Control Center toggle, Settings pane and instant live synchronization without a respring.</p></div>
+</div>
+</section>
+<section aria-labelledby="metrics">
+<h2 id="metrics">Everything at a glance</h2>
+<table class="metrics">
+<thead><tr><th>Metric</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>FPS</td><td><code>CADisplayLink</code> frame timing</td></tr>
+<tr><td>Frametime</td><td>Frame duration in milliseconds</td></tr>
+<tr><td>1% / 0.1% Low FPS</td><td>Preallocated 1000-frame C ring buffer</td></tr>
+<tr><td>CPU</td><td><code>host_processor_info</code> deltas</td></tr>
+<tr><td>RAM</td><td><code>host_statistics64</code> memory statistics</td></tr>
+<tr><td>Network DL / UL</td><td>Active interface throughput deltas</td></tr>
+<tr><td>Battery</td><td>Cached <code>UIDevice</code> battery level</td></tr>
+<tr><td>CPU temperature</td><td>Thermal sensors with thermal-state fallback</td></tr>
+</tbody>
+</table>
+</section>
+<section aria-labelledby="modes">
+<h2 id="modes">Two modes. Zero clutter.</h2>
+<div class="modes">
+<div><h3>Dark Material HUD</h3><p>A crisp iOS 16-inspired card with fixed monospaced metrics, safe-area-aware positioning, touch pass-through and GPU-composited sparklines. Seven positions and smooth scaling from 0.3× to 1.5×.</p></div>
+<div><h3>CLI Mode</h3><p>A minimal three-line <code>net_graph</code>-style readout above the Home Bar — no card, border or graphs. Every metric toggle is respected.</p></div>
+</div>
+<pre>FPS:120  FT:8.3 ms  CPU:12%  RAM:64%
+1% LOW:110  0.1% LOW:95  BAT:87%  42°C
+NET: ↓512 KB/s ↑1.4 MB/s</pre>
+</section>
+<section id="installation" aria-labelledby="install">
+<h2 id="install">Installation</h2>
+<p>Install the package, open <strong>Settings → Pulse</strong> and choose your metrics, mode, position and scale. Add the Pulse toggle in Control Center for instant access. All settings apply live — no respring required.</p>
+<div class="package-meta">
 <div class="row"><span>Version</span><span>1.1.1</span></div>
+<div class="row"><span>Package</span><span>com.astro.pulse</span></div>
 <div class="row"><span>Architecture</span><span>iphoneos-arm64</span></div>
-<div class="row"><span>Jailbreak</span><span>Rootless</span></div>
-<div class="row"><span>Maintainer</span><span>ASTRO RnD</span></div>
+<div class="row"><span>Compatibility</span><span>Rootless iOS</span></div>
 </div>
-<ul class="features">
-<li>Nine live system metrics and optional graphs</li>
-<li>Control Center integration</li>
-<li>Dark Material HUD and CLI Mode</li>
-</ul>
 <div class="actions">
-<a class="button primary" href="sileo://source/https://wallh4ck.github.io/">Add source to Sileo</a>
-<a class="button" href="https://github.com/wallh4ck/Pulse/releases/latest">Release notes on GitHub ↗</a>
-<a class="button" href="../../debs/com.astro.pulse_1.1.1_iphoneos-arm64.deb">Download .deb</a>
+<a class="button primary" href="../../debs/com.astro.pulse_1.1.1_iphoneos-arm64.deb">Download .deb</a>
+<a class="button" href="https://github.com/wallh4ck/Pulse/releases/latest">Release notes ↗</a>
 </div>
-<footer>Designed by wallh4ck · @aimskype</footer>
+</section>
 </main>
+<footer>
+<strong>ASTRO RnD</strong>
+<p>Designed by <a href="https://github.com/wallh4ck">wallh4ck</a> · Feedback &amp; contact: <a href="https://t.me/aimskype">@aimskype</a></p>
+<a href="https://github.com/wallh4ck/Pulse/issues/new">Report an issue</a>
+</footer>
+<div class="footer-line" aria-hidden="true"></div>
 </body>
 </html>

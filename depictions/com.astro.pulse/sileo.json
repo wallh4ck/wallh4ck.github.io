@@ -1,6 +1,9 @@
 {
-  "minVersion": "0.1",
+  "minVersion": "0.4",
   "class": "DepictionTabView",
+  "headerImage": "https://files.catbox.moe/154hq4.png",
+  "tintColor": "#79c0ff",
+  "backgroundColor": "#0d1117",
   "tabs": [
     {
       "tabname": "Details",
@@ -8,11 +11,43 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "Pulse"
+          "title": "Meet Pulse",
+          "useBoldText": true,
+          "useBottomMargin": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Your iPhone's vital signs in one elegant overlay. Pulse provides real-time system telemetry inside SpringBoard, with optional graphs, Control Center integration and a minimal CLI mode.",
+          "markdown": "**Your iPhone's vital signs. One elegant overlay.**\n\nMinimalist real-time telemetry, hosted directly inside SpringBoard. Nine live metrics, optional graphs, Control Center integration and a minimal CLI mode.",
+          "useSpacing": true,
+          "tintColor": "#79c0ff"
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "screenshots": [
+            {
+              "url": "https://files.catbox.moe/ak94wz.png",
+              "accessibilityText": "Pulse native settings, Dark Material HUD and CLI Mode"
+            }
+          ],
+          "itemCornerRadius": 12,
+          "itemSize": {
+            "x": 320,
+            "y": 299
+          }
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 20
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Two modes. Zero clutter.",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Dark Material HUD**\nA crisp iOS 16-inspired card with monospaced metrics, safe-area-aware positioning and GPU-composited graphs.\n\n**CLI Mode**\nA minimal three-line net_graph-style readout above the Home Bar — no card, border or graphs.",
           "useSpacing": true
         },
         {
@@ -31,9 +66,72 @@
           "text": "iphoneos-arm64 · rootless"
         },
         {
+          "class": "DepictionTableTextView",
+          "title": "Maintainer",
+          "text": "ASTRO RnD"
+        },
+        {
           "class": "DepictionTableButtonView",
-          "title": "View on GitHub",
-          "action": "https://github.com/wallh4ck/Pulse"
+          "title": "View Pulse on GitHub",
+          "action": "https://github.com/wallh4ck/Pulse",
+          "openExternal": 1,
+          "tintColor": "#79c0ff"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**ASTRO RnD**\n\nDesigned by [wallh4ck](https://github.com/wallh4ck) · Feedback & contact: [@aimskype](https://t.me/aimskype)",
+          "tintColor": "#79c0ff"
+        }
+      ]
+    },
+    {
+      "tabname": "Features",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Everything at a glance",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "• **FPS** — CADisplayLink frame timing\n• **Frametime** — frame duration in milliseconds\n• **1% / 0.1% Low FPS** — preallocated C ring buffer\n• **CPU** — host_processor_info deltas\n• **RAM** — host_statistics64 memory statistics\n• **Network DL / UL** — active interface deltas\n• **Battery** — cached UIDevice battery level\n• **CPU temperature** — thermal sensors with thermal-state fallback",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Live",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Nine real-time metrics with optional 30-second graphs and independent visibility controls.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Lightweight",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "No live blur, Auto Layout or drawRect: rendering. Disabled metrics do not query their underlying hardware APIs.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Native",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Control Center toggle, Settings pane and instant live synchronization without a respring.",
+          "useSpacing": true
         }
       ]
     },
@@ -43,11 +141,30 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "Version 1.1.1"
+          "title": "Version 1.1.1",
+          "useBoldText": true,
+          "useBottomMargin": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "See the release notes and installation details in the [Pulse GitHub repository](https://github.com/wallh4ck/Pulse/releases/latest)."
+          "markdown": "See the complete release notes and installation details in the [Pulse GitHub repository](https://github.com/wallh4ck/Pulse/releases/latest).",
+          "tintColor": "#79c0ff",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Open latest release",
+          "action": "https://github.com/wallh4ck/Pulse/releases/latest",
+          "openExternal": 1,
+          "tintColor": "#0a2540",
+          "yPadding": 12
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report an issue",
+          "action": "https://github.com/wallh4ck/Pulse/issues/new",
+          "openExternal": 1,
+          "tintColor": "#79c0ff"
         }
       ]
     }
