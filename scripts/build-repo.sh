@@ -39,6 +39,7 @@ dpkg-scanpackages -m debs > Packages
 awk '
   { print }
   /^Package: com\.astro\.pulse$/ {
+    print "Icon: https://files.catbox.moe/72t506.jpg"
     print "Depiction: https://wallh4ck.github.io/depictions/com.astro.pulse/"
     print "SileoDepiction: https://wallh4ck.github.io/depictions/com.astro.pulse/sileo.json"
   }
@@ -48,7 +49,7 @@ gzip -9 -c Packages > Packages.gz
 bzip2 -9 -c Packages > Packages.bz2
 
 curl -fL \
-  "https://raw.githubusercontent.com/wallh4ck/Pulse/main/PulsePrefs/Resources/icon@3x.png" \
+  "https://files.catbox.moe/72t506.jpg" \
   -o CydiaIcon.png
 
 cp index.html Release Packages Packages.gz Packages.bz2 CydiaIcon.png _site/

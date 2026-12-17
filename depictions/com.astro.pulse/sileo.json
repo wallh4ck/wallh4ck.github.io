@@ -1,7 +1,7 @@
 {
   "minVersion": "0.4",
   "class": "DepictionTabView",
-  "headerImage": "https://files.catbox.moe/154hq4.png",
+  "headerImage": "https://files.catbox.moe/mbhu5f.png",
   "tintColor": "#79c0ff",
   "backgroundColor": "#0d1117",
   "tabs": [
@@ -25,15 +25,20 @@
           "class": "DepictionScreenshotsView",
           "screenshots": [
             {
-              "url": "https://files.catbox.moe/ak94wz.png",
-              "accessibilityText": "Pulse native settings, Dark Material HUD and CLI Mode"
+              "url": "https://files.catbox.moe/ewdm26.png",
+              "accessibilityText": "Pulse native settings"
+            },
+            {
+              "url": "https://files.catbox.moe/w7vvrh.jpg",
+              "accessibilityText": "Pulse Dark Material HUD"
+            },
+            {
+              "url": "https://files.catbox.moe/yeq6t5.jpg",
+              "accessibilityText": "Pulse CLI Mode"
             }
           ],
           "itemCornerRadius": 12,
-          "itemSize": {
-            "x": 320,
-            "y": 299
-          }
+          "itemSize": "{220, 390}"
         },
         {
           "class": "DepictionSpacerView",
