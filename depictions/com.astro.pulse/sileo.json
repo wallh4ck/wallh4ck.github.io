@@ -1,0 +1,55 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Pulse"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Your iPhone's vital signs in one elegant overlay. Pulse provides real-time system telemetry inside SpringBoard, with optional graphs, Control Center integration and a minimal CLI mode.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.1.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Package",
+          "text": "com.astro.pulse"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "iphoneos-arm64 · rootless"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "View on GitHub",
+          "action": "https://github.com/wallh4ck/Pulse"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Version 1.1.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "See the release notes and installation details in the [Pulse GitHub repository](https://github.com/wallh4ck/Pulse/releases/latest)."
+        }
+      ]
+    }
+  ]
+}
